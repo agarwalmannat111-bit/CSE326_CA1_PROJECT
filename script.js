@@ -11,8 +11,7 @@ function login() {
     var password = document.getElementById("loginPassword").value;
 
     if (email == "" || password == "") {
-        document.getElementById("loginMessage").innerHTML =
-        "Please enter email and password.";
+        document.getElementById("loginMessage").innerHTML = "Please enter email and password.";
     }
     else {
         alert("Login successful!");
@@ -21,7 +20,7 @@ function login() {
         closeLogin();
     }
 }
-// Place a bid on an item
+
 function placeBid(itemNumber) {
     var priceId = "price" + itemNumber;
     var currentPrice = Number(document.getElementById(priceId).innerHTML);
@@ -40,7 +39,6 @@ function placeBid(itemNumber) {
     }
 }
 
-// Search for an item
 function searchItems() {
     var searchText = document.getElementById("searchBox").value.toLowerCase();
     var items = document.getElementsByClassName("item");
@@ -63,7 +61,6 @@ function searchItems() {
     }
 }
 
-// Show all products
 function showAll() {
     var items = document.getElementsByClassName("item");
     for (var i = 0; i < items.length; i++) {
@@ -73,7 +70,6 @@ function showAll() {
     document.getElementById("noResult").innerHTML = "";
 }
 
-// Add a new product
 function addItem() {
     var name = document.getElementById("itemName").value;
     var category = document.getElementById("itemCategory").value;
@@ -98,7 +94,6 @@ function addItem() {
     document.getElementById("sellForm").reset();
 }
 
-// Delete a product by its exact name
 function deleteItem() {
     var name = document.getElementById("deleteName").value.toLowerCase();
     var items = document.getElementsByClassName("item");
